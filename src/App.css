@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f7f4ef;
+}
+
+header #title {
+  background-color: #1a1a18;
+  min-width: 99vw;
+  min-height: 30vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  border-bottom: 2px solid #c5a84f;
+}
+
+header #title p {
+  margin: 0;
+  color: white;
+  text-align: center;
+}
+
+header #title #title-1 {
+  color: #846e32;
+  word-spacing: 0.3rem;
+}
+
+header #title #title-2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+header #title #title-3 {
+  background-color: #c5a84f;
+  padding: 0.6rem;
+  margin-top: 1rem;
+}
+
+header #title #title-3-text {
+  color: black;
+  font-weight: 600;
+  word-spacing: 0.4rem;
+}
+
+#task {
+  display: flex;
+  flex-direction: row;
+}
